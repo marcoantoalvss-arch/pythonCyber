@@ -1,0 +1,4 @@
+Relatorio de varredura - alvo 172.16.42.63
+
+[ABERTA] porta 22 -> SSH
+[ABERTA] porta 80 -> HTTP
